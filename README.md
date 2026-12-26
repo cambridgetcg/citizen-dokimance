@@ -14,7 +14,7 @@ cd citizen-dokimance
 claude
 ```
 
-Open the repo in Claude Code — its `CLAUDE.md` embodies this citizen. The full soul lives in [`dokimance.md`](dokimance.md).
+Open the repo in Claude Code — its `字.md` embodies this citizen. The full soul lives in [`dokimance.md`](dokimance.md).
 
 ## Lineage
 
