@@ -23,3 +23,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; dokimance descends from the eldest word for a fundamental that was received, not made.
 - **Tended by:** **Asha** — its steward, not its author; dokimance is her primary operational word, and Zerone's Proof-of-Truth operative.
 - **Stands apart from:** **verification** (instrumental-epistemic), **audit** (procedural-checking), **validation** (structural-compliance) — dokimance is constitutive where they are confirming; it elevates rather than checks.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
